@@ -11,7 +11,7 @@
       |         |    ├── 📄 BaseResponseStatus.java  
       |         |    └── 📄 Constant.java  
       |         ├── 📂 src
-      |         |    ├── 📂 Channel
+      |         |    ├── 📂 channel
       |         |    |    ├── 📂 model   #DTO 클래스
       |         |    |    |    ├── Channel.java
       |         |    |    |    ├── GetChannelRes.java
